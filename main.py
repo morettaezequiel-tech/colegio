@@ -1,0 +1,13 @@
+nombre = input('ingrese el nombre del medicamento ')
+laboratorio = input('ingrese el laboratorio del medicamento ')
+precio = float(input('ingrese el precio '))
+stock = int(input('ingrese el stock '))
+vencimiento = input('ingrese la fecha de vencimiento')
+print(nombre, laboratorio, precio, stock, vencimiento)
+
+print('\n---- PRODUCTO INGRESADO ---- ')
+print('medicamento:', nombre)
+print('labnoratorio: ', laboratorio)
+print('precio: $ ', precio)
+print('stock: ', stock)
+print('vencimiento: ', vencimiento)
